@@ -1,0 +1,1 @@
+This script will allow you to check how many days until your Tenable.SC license will expire.
